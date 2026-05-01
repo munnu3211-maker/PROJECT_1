@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🗳️ JanVote — Personalized Election Journey Assistant
 
 <div align="center">
@@ -191,3 +192,6 @@ VITE_FIREBASE_PROJECT_ID=...
 Built for the **VirtualPromptWar** Hackathon by Google & Hack2skill.
 
 #VirtualPromptWar #GoogleCloud #Hack2Skill #BuiltWithGemini
+=======
+# PROJECT_1
+>>>>>>> 5ad7698d5828d9fcf45a60b762563285910fcc5c
